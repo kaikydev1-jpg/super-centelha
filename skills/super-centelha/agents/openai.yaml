@@ -1,0 +1,5 @@
+interface:
+  display_name: "Super Centelha"
+  short_description: "Crie jogos com escolhas guiadas ou modo surpresa"
+  default_prompt: "Use $super-centelha para criar meu jogo. Comece pelas escolhas que ainda estão em aberto e ofereça a opção de me surpreender."
+  brand_color: "#D45524"

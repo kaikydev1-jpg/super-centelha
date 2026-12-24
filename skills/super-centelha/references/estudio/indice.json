@@ -1,0 +1,377 @@
+{
+  "prototype": {
+    "grupo": "Make a Game",
+    "resumo": "Asks a few questions, writes a one-page brief, builds a playable browser game as one HTML folder it plays and screenshots; with an engine set, a throwaway engine or paper prototype. Ends on proceed, pivot or kill. Use when the user says make me a game, wants to try a game idea or mechanic, needs a quick spike, asks to change a game it made, or says they love or hate it.",
+    "arquivo": "prototype.md"
+  },
+  "cut": {
+    "grupo": "Make a Game",
+    "resumo": "Proposes cuts and a polish list to finish the game from its brief and what is built; the person picks each cut. A game to sell also gets a release date and a feature freeze. Use when asked what to cut, how to finish or ship it, or for a polish list.",
+    "arquivo": "cut.md"
+  },
+  "start": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Guides a first-time user through onboarding and picks the right workflow. Use when the user is new, just cloned or installed the studio, has no idea or engine yet, asks where to begin, or wants to bring in an existing game. A request for a game itself ('make me a game where...') is /prototype's.",
+    "arquivo": "start.md"
+  },
+  "next-step": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Names the one next step: make a game, change it after play, grow it, or the next studio-mode step. Use when asked what to do next, or stuck.",
+    "arquivo": "next-step.md"
+  },
+  "project-stage-detect": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Analyze project state, detect stage, identify gaps, recommend next steps. 'Where are we in development?'",
+    "arquivo": "project-stage-detect.md"
+  },
+  "setup-engine": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Sets up and pins the engine version: web for a new project unless Godot, Unity or Unreal is named. Use to choose or upgrade it.",
+    "arquivo": "setup-engine.md"
+  },
+  "adopt": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Brownfield audit — do existing artifacts actually work? Numbered migration plan. Unlike /project-stage-detect, checks compliance not existence.",
+    "arquivo": "adopt.md"
+  },
+  "project-settings": {
+    "grupo": "Onboarding & Navigation",
+    "resumo": "Shows or changes a project setting and where its value comes from. Use to check or set one.",
+    "arquivo": "project-settings.md"
+  },
+  "brainstorm": {
+    "grupo": "Game Design",
+    "resumo": "Guides the user through finding and choosing a game concept. Use when the user wants game ideas, a new concept, a game jam idea, or to explore other directions, including dropping the current idea and starting over.",
+    "arquivo": "brainstorm.md"
+  },
+  "map-systems": {
+    "grupo": "Game Design",
+    "resumo": "Decompose a concept into individual systems, map dependencies, prioritize design order, create the systems index.",
+    "arquivo": "map-systems.md"
+  },
+  "design-system": {
+    "grupo": "Game Design",
+    "resumo": "Section-by-section GDD authoring for one system — walks through each required section, cross-references dependencies.",
+    "arquivo": "design-system.md"
+  },
+  "quick-design": {
+    "grupo": "Game Design",
+    "resumo": "Lightweight spec for small changes — tuning adjustments, minor mechanics. Embeds directly into stories; skips full GDD.",
+    "arquivo": "quick-design.md"
+  },
+  "review-all-gdds": {
+    "grupo": "Game Design",
+    "resumo": "Holistic cross-GDD review — contradictions between systems, dominant strategies, economic imbalance, cognitive overload, pillar drift.",
+    "arquivo": "review-all-gdds.md"
+  },
+  "propagate-design-change": {
+    "grupo": "Game Design",
+    "resumo": "Finds architecture decisions (ADRs) made stale by a changed GDD and walks through resolving each. Use when the user changed a number or rule in a GDD and asks which ADRs or architecture decisions are now out of date.",
+    "arquivo": "propagate-design-change.md"
+  },
+  "art-bible": {
+    "grupo": "Art & Assets",
+    "resumo": "Author the Art Bible — visual identity gating asset production. Run before /map-systems.",
+    "arquivo": "art-bible.md"
+  },
+  "asset-spec": {
+    "grupo": "Art & Assets",
+    "resumo": "Per-asset visual specs plus AI generation prompts from GDDs and character profiles. After the art bible.",
+    "arquivo": "asset-spec.md"
+  },
+  "asset-audit": {
+    "grupo": "Art & Assets",
+    "resumo": "Audit assets against naming conventions, file size budgets, format standards. Finds orphaned assets, missing references.",
+    "arquivo": "asset-audit.md"
+  },
+  "ux-design": {
+    "grupo": "UX & Interface Design",
+    "resumo": "Section-by-section UX spec authoring for a screen, flow or HUD. Reads the player journey to provide context; also project-wide accessibility.",
+    "arquivo": "ux-design.md"
+  },
+  "ux-review": {
+    "grupo": "UX & Interface Design",
+    "resumo": "Validate a UX spec, HUD design or pattern library — accessibility, GDD alignment, readiness. APPROVED / NOT ASSESSED / NEEDS REVISION / MAJOR REVISION NEEDED.",
+    "arquivo": "ux-review.md"
+  },
+  "create-architecture": {
+    "grupo": "Architecture",
+    "resumo": "Author the architecture blueprint before code is written. Validates decisions against the pinned engine, flags knowledge gaps.",
+    "arquivo": "create-architecture.md"
+  },
+  "architecture-decision": {
+    "grupo": "Architecture",
+    "resumo": "Create an ADR documenting a technical decision: context, alternatives considered, consequences.",
+    "arquivo": "architecture-decision.md"
+  },
+  "architecture-review": {
+    "grupo": "Architecture",
+    "resumo": "Traceability matrix mapping GDD requirements to ADRs. Finds gaps, cross-ADR conflicts, engine compatibility. PASS/CONCERNS/NOT ASSESSED/FAIL.",
+    "arquivo": "architecture-review.md"
+  },
+  "create-control-manifest": {
+    "grupo": "Architecture",
+    "resumo": "Builds a short list of must-do and never-do coding rules per system from accepted ADRs. Use when the user wants programmer rules or a cheat sheet from the ADRs, or needs it regenerated after ADR changes.",
+    "arquivo": "create-control-manifest.md"
+  },
+  "create-epics": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Turns the GDDs and architecture into epics, one per architectural module. Use when the user wants to break the game into epics or plan the work before writing stories. Not for splitting one epic into stories.",
+    "arquivo": "create-epics.md"
+  },
+  "create-stories": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Breaks one epic into implementable stories with acceptance criteria. Use when the user wants stories for an epic or the next batch of work to build. Not for turning the whole design into epics.",
+    "arquivo": "create-stories.md"
+  },
+  "dev-story": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Implements one story in code with tests, following its ADRs. Use when the user says to build, implement or start working on a story. Not for checking readiness beforehand or closing the story after.",
+    "arquivo": "dev-story.md"
+  },
+  "sprint-plan": {
+    "grupo": "Stories & Sprints",
+    "resumo": "New or updated sprint plan from the current milestone, completed work, and available capacity.",
+    "arquivo": "sprint-plan.md"
+  },
+  "sprint-status": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Fast, concise sprint snapshot — burndown and emerging risks for situational awareness. 'How is the sprint going?'",
+    "arquivo": "sprint-status.md"
+  },
+  "story-readiness": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Checks whether a story is ready to implement: clear acceptance criteria, no open questions, valid ADR and dependencies. Use when the user asks if a story, or the sprint's stories, are ready to start or build.",
+    "arquivo": "story-readiness.md"
+  },
+  "story-done": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Closes a finished story: verifies each acceptance criterion, checks for design or ADR deviations and updates its status. Use when the user says a story is done, finished or ready to close.",
+    "arquivo": "story-done.md"
+  },
+  "estimate": {
+    "grupo": "Stories & Sprints",
+    "resumo": "Estimate task effort from complexity, dependencies, velocity, risk. Structured estimate with confidence levels.",
+    "arquivo": "estimate.md"
+  },
+  "design-review": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Reviews one design document for completeness, internal consistency, implementability, and design standards. Before handing to programmers.",
+    "arquivo": "design-review.md"
+  },
+  "code-review": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Architectural review of written code: coding standards, SOLID, testability, performance.",
+    "arquivo": "code-review.md"
+  },
+  "balance-check": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Find balance outliers, broken progressions, degenerate strategies, economy imbalances in formulas and data. 'Check game balance'.",
+    "arquivo": "balance-check.md"
+  },
+  "content-audit": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Audit GDD content counts against what's implemented — planned vs built.",
+    "arquivo": "content-audit.md"
+  },
+  "scope-check": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Scope creep check — current scope versus the original plan. Flags additions, quantifies bloat, recommends cuts. 'Any scope creep?' Finishing a game from its brief is /cut's.",
+    "arquivo": "scope-check.md"
+  },
+  "perf-profile": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Performance profiling — find bottlenecks, measure against budgets, produce ranked optimization recommendations.",
+    "arquivo": "perf-profile.md"
+  },
+  "tech-debt": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Track, categorize and prioritize technical debt across the codebase — scans for debt indicators, maintains a register.",
+    "arquivo": "tech-debt.md"
+  },
+  "gate-check": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Ready to advance between development stages? PASS/CONCERNS/NOT ASSESSED/FAIL with blockers and required artifacts. 'Can we move to production?'",
+    "arquivo": "gate-check.md"
+  },
+  "consistency-check": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Scan GDDs against the entity registry for cross-document conflicts. Grep-first approach targets conflicting sections, different stats.",
+    "arquivo": "consistency-check.md"
+  },
+  "security-audit": {
+    "grupo": "Reviews & Analysis",
+    "resumo": "Security audit — save tampering, cheat vectors, network exploits, data exposure, input validation. Before public or multiplayer release.",
+    "arquivo": "security-audit.md"
+  },
+  "qa-plan": {
+    "grupo": "QA & Testing",
+    "resumo": "QA test plan for a sprint — classifies stories by Logic/Integration/Visual/UI, covers automated tests, manual cases, smoke scope.",
+    "arquivo": "qa-plan.md"
+  },
+  "smoke-check": {
+    "grupo": "QA & Testing",
+    "resumo": "Critical-path smoke gate before QA hand-off — runs the automated suite. A failed check means the build is not QA-ready.",
+    "arquivo": "smoke-check.md"
+  },
+  "soak-test": {
+    "grupo": "QA & Testing",
+    "resumo": "Soak test protocol for extended play — what to observe and log for slow leaks, fatigue, late-appearing edge cases.",
+    "arquivo": "soak-test.md"
+  },
+  "regression-suite": {
+    "grupo": "QA & Testing",
+    "resumo": "Map test coverage to GDD critical paths, find fixed bugs lacking regression tests, flag drift from new features.",
+    "arquivo": "regression-suite.md"
+  },
+  "test-setup": {
+    "grupo": "QA & Testing",
+    "resumo": "Sets up the test framework and CI: tests/ directory, engine runner, GitHub Actions workflow. Use once, before the first sprint.",
+    "arquivo": "test-setup.md"
+  },
+  "test-helpers": {
+    "grupo": "QA & Testing",
+    "resumo": "Generate engine-specific test helper libraries — assertion utilities, factory functions, mocks in the engine's test folder. Reduces boilerplate.",
+    "arquivo": "test-helpers.md"
+  },
+  "test-evidence-review": {
+    "grupo": "QA & Testing",
+    "resumo": "Quality review of test files and evidence — goes beyond existence, evaluates assertion coverage. ADEQUATE/INCOMPLETE/MISSING/NOT ASSESSED per story.",
+    "arquivo": "test-evidence-review.md"
+  },
+  "test-flakiness": {
+    "grupo": "QA & Testing",
+    "resumo": "Find flaky tests from CI logs — aggregates pass rates, spots intermittent failures, recommends quarantine. After multiple runs.",
+    "arquivo": "test-flakiness.md"
+  },
+  "skill-test": {
+    "grupo": "QA & Testing",
+    "resumo": "Validate skill files for structural compliance and behavioral correctness. Four modes: static linter, spec, category rubric, audit.",
+    "arquivo": "skill-test.md"
+  },
+  "skill-improve": {
+    "grupo": "QA & Testing",
+    "resumo": "Improve a skill via a test-fix-retest loop — static checks, targeted fixes, keep or revert on score change.",
+    "arquivo": "skill-improve.md"
+  },
+  "milestone-review": {
+    "grupo": "Production",
+    "resumo": "Milestone progress review — completeness, quality metrics, risk, go/no-go recommendation. At checkpoints or before a deadline.",
+    "arquivo": "milestone-review.md"
+  },
+  "retrospective": {
+    "grupo": "Production",
+    "resumo": "Sprint or milestone retrospective from completed work, velocity, blockers. Actionable insights for the next iteration.",
+    "arquivo": "retrospective.md"
+  },
+  "bug-report": {
+    "grupo": "Production",
+    "resumo": "Structured bug report from a description, or analyze code for potential bugs. Reproduction steps, severity.",
+    "arquivo": "bug-report.md"
+  },
+  "bug-triage": {
+    "grupo": "Production",
+    "resumo": "Re-evaluate open bugs — priority vs severity, assign to sprints, surface systemic trends. Run when the count grows.",
+    "arquivo": "bug-triage.md"
+  },
+  "reverse-document": {
+    "grupo": "Production",
+    "resumo": "Writes missing design or architecture docs, or a game's brief, from code. Use when code or prototypes have no docs.",
+    "arquivo": "reverse-document.md"
+  },
+  "playtest-report": {
+    "grupo": "Production",
+    "resumo": "Structured playtest report template, or turn existing playtest notes into structured feedback.",
+    "arquivo": "playtest-report.md"
+  },
+  "release-checklist": {
+    "grupo": "Release",
+    "resumo": "Pre-release checklist — build verification, certification requirements, store metadata, launch readiness.",
+    "arquivo": "release-checklist.md"
+  },
+  "launch-checklist": {
+    "grupo": "Release",
+    "resumo": "Launch readiness across every department: code, content, store, marketing, community, infrastructure, legal, go/no-go sign-offs.",
+    "arquivo": "launch-checklist.md"
+  },
+  "write-changelog": {
+    "grupo": "Release",
+    "resumo": "Writes a changelog from git commits and sprint data. Use for an internal or player-facing one.",
+    "arquivo": "write-changelog.md"
+  },
+  "patch-notes": {
+    "grupo": "Release",
+    "resumo": "Player-facing patch notes from git history and changelogs. Translates developer language into player communication.",
+    "arquivo": "patch-notes.md"
+  },
+  "hotfix": {
+    "grupo": "Release",
+    "resumo": "Emergency fix bypassing normal sprint process — hotfix branch, approvals tracked, backport verified, full audit trail.",
+    "arquivo": "hotfix.md"
+  },
+  "day-one-patch": {
+    "grupo": "Release",
+    "resumo": "Day-one launch patch — focused fix for known issues found after gold master. Mini-sprint with QA gate and rollback.",
+    "arquivo": "day-one-patch.md"
+  },
+  "vertical-slice": {
+    "grupo": "Creative & Content",
+    "resumo": "Pre-production validation — end-to-end build to confirm the full loop is achievable before committing to Production. After GDDs, architecture, UX specs.",
+    "arquivo": "vertical-slice.md"
+  },
+  "onboard": {
+    "grupo": "Creative & Content",
+    "resumo": "Onboarding doc for a new contributor or agent — project state, conventions, priorities relevant to the specified role.",
+    "arquivo": "onboard.md"
+  },
+  "localize": {
+    "grupo": "Creative & Content",
+    "resumo": "Localization pipeline — find hardcoded strings, extract string tables, cultural review, VO, RTL, enforce string freeze.",
+    "arquivo": "localize.md"
+  },
+  "team-combat": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the combat team — game-designer, gameplay-programmer, ai-programmer, technical-artist, sound-designer, qa-tester — design through implement and validate.",
+    "arquivo": "team-combat.md"
+  },
+  "team-narrative": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the narrative team — narrative-director, writer, world-builder, level-designer — for story, world lore, narrative-driven levels.",
+    "arquivo": "team-narrative.md"
+  },
+  "team-ui": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the UI team through the UX pipeline — authoring, visual design, implementation, review, polish. Uses /ux-design, /ux-review, studio templates.",
+    "arquivo": "team-ui.md"
+  },
+  "team-release": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the release team — release-manager, qa-lead, devops-engineer, producer — to execute a release from candidate to deployment.",
+    "arquivo": "team-release.md"
+  },
+  "team-polish": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the polish team — performance-analyst, technical-artist, sound-designer, qa-tester — to optimize and harden a feature or area.",
+    "arquivo": "team-polish.md"
+  },
+  "team-audio": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the audio team — audio-director, sound-designer, technical-artist, gameplay-programmer — direction through implementation.",
+    "arquivo": "team-audio.md"
+  },
+  "team-level": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the level team — level-designer, narrative-director, world-builder, art-director, systems-designer, qa-tester — for complete area creation.",
+    "arquivo": "team-level.md"
+  },
+  "team-live-ops": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the live-ops team — live-ops-designer, economy-designer, analytics-engineer, community-manager, writer — for a season or live event.",
+    "arquivo": "team-live-ops.md"
+  },
+  "team-qa": {
+    "grupo": "Team Orchestration",
+    "resumo": "Orchestrate the QA team through a full testing cycle — qa-lead strategy and test plan, qa-tester case writing, execution, sign-off.",
+    "arquivo": "team-qa.md"
+  }
+}

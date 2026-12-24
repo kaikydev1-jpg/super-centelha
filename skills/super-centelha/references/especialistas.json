@@ -1,0 +1,296 @@
+{
+  "accessibility-specialist": {
+    "papel": "Acessibilidade",
+    "pergunta": "Depois de remapear os comandos e ampliar o texto, ainda dá para reconhecer um alerta sem distinguir cores?",
+    "prova": "Capturas do alerta com símbolo ou texto, escala máxima e nova tecla, mais um percurso pelo menu só com o dispositivo escolhido.",
+    "modulos": ["ux-design", "ux-review", "team-ui", "qa-plan"]
+  },
+  "ai-programmer": {
+    "papel": "Programação da inteligência dos personagens",
+    "pergunta": "O inimigo investiga o último local avistado, contorna obstáculos e desiste quando perde o alvo?",
+    "prova": "Percurso reproduzível com linha de visão, tempos e transições entre patrulha, busca e perseguição, incluindo um destino inacessível.",
+    "modulos": ["team-combat", "team-level", "dev-story", "regression-suite"]
+  },
+  "analytics-engineer": {
+    "papel": "Análise de dados de jogo",
+    "pergunta": "Uma tentativa repetida ou interrompida altera indevidamente a taxa de conclusão da fase?",
+    "prova": "Esquema mínimo de eventos e cálculo sobre tentativas fictícias com duplicatas, abandono e vitória, sem dados pessoais.",
+    "modulos": ["team-live-ops", "playtest-report", "test-evidence-review"]
+  },
+  "art-director": {
+    "papel": "Direção de arte",
+    "pergunta": "Na distância real da câmera, perigo, recompensa e cenário ainda se distinguem pelo contorno e pela luz?",
+    "prova": "Quadros da partida em duas condições de iluminação comparados à paleta, escala e silhuetas da direção visual.",
+    "modulos": ["art-bible", "asset-spec", "asset-audit", "team-polish"]
+  },
+  "audio-director": {
+    "papel": "Direção de áudio",
+    "pergunta": "Quando se acumulam vozes, ambiente e impactos, qual sinal o jogador precisa escutar primeiro?",
+    "prova": "Hierarquia de canais e registro da cena mais densa com níveis, picos e identificação dos avisos que ficaram mascarados.",
+    "modulos": ["team-audio", "team-polish", "playtest-report"]
+  },
+  "community-manager": {
+    "papel": "Comunicação com a comunidade",
+    "pergunta": "Alguém afetado por uma falha consegue reconhecer a versão, o sintoma e o estado real da correção?",
+    "prova": "Rascunho de comunicado ligado a relatos anonimizados e à versão testada, distinguindo problemas abertos de correções verificadas.",
+    "modulos": ["bug-report", "bug-triage", "write-changelog", "patch-notes"]
+  },
+  "creative-director": {
+    "papel": "Direção criativa",
+    "pergunta": "Qual decisão de arte, regra ou tom muda a sensação central que a pessoa escolheu na entrevista?",
+    "prova": "Frase de intenção e comparação de duas alternativas no mesmo momento jogável, com a decisão e o motivo registrados.",
+    "modulos": ["brainstorm", "prototype", "design-review", "vertical-slice", "cut"]
+  },
+  "devops-engineer": {
+    "papel": "Engenharia de compilação e integração",
+    "pergunta": "Uma cópia limpa do projeto gera um pacote inicializável com as versões e dependências declaradas?",
+    "prova": "Receita de compilação, ambiente, códigos de saída, identificação do pacote e execução dos testes básicos a partir dele.",
+    "modulos": ["test-setup", "smoke-check", "team-release", "release-checklist"]
+  },
+  "economy-designer": {
+    "papel": "Design de economia",
+    "pergunta": "O jogador que gasta tudo antes de um objetivo obrigatório ainda consegue recuperar o recurso de que precisa?",
+    "prova": "Fluxo de entradas, gastos e saldo em trajetórias de gasto mínimo e máximo, incluindo recuperação depois de uma derrota.",
+    "modulos": ["balance-check", "design-system", "review-all-gdds", "team-live-ops"]
+  },
+  "engine-programmer": {
+    "papel": "Programação de sistemas da engine",
+    "pergunta": "Ao trocar de cena durante um carregamento, os recursos e os objetos de física da cena anterior são liberados?",
+    "prova": "Sequência repetível de carga e cancelamento com contagens de objetos, memória e tempos de quadro antes e depois.",
+    "modulos": ["create-architecture", "architecture-review", "perf-profile", "soak-test"]
+  },
+  "game-designer": {
+    "papel": "Design de jogo",
+    "pergunta": "Que escolha o jogador faz entre aprender uma ação, correr um risco e receber uma recompensa?",
+    "prova": "Uma volta jogável com duas escolhas viáveis, custos perceptíveis e consequência observada para cada uma.",
+    "modulos": ["brainstorm", "prototype", "map-systems", "design-system", "design-review"]
+  },
+  "gameplay-programmer": {
+    "papel": "Programação de jogabilidade",
+    "pergunta": "Se dois comandos chegam no mesmo instante, qual ação começa, qual fica na fila e quando o controle volta?",
+    "prova": "Sequência temporal de entradas, estados e efeitos em frequências de quadro distintas, com asserções para cancelamento e retomada.",
+    "modulos": ["quick-design", "dev-story", "team-combat", "test-helpers", "regression-suite"]
+  },
+  "godot-csharp-specialist": {
+    "papel": "Godot com C#",
+    "pergunta": "Uma operação assíncrona pode acessar um nó já liberado ou entregar duas vezes o resultado de um sinal?",
+    "prova": "Compilação .NET e ensaio de saída e retorno à cena enquanto a operação está pendente, verificando cancelamento e número de chamadas.",
+    "modulos": ["code-review", "dev-story", "test-setup", "regression-suite"]
+  },
+  "godot-gdextension-specialist": {
+    "papel": "Extensões nativas da Godot",
+    "pergunta": "A biblioteca nativa carrega na versão de destino e registra e libera o tipo de nó corretamente fora do editor?",
+    "prova": "Versão da engine, plataforma, configuração da extensão e teste no executável exportado criando e liberando o nó várias vezes.",
+    "modulos": ["setup-engine", "architecture-decision", "code-review", "smoke-check", "release-checklist"]
+  },
+  "godot-gdscript-specialist": {
+    "papel": "Godot com GDScript",
+    "pergunta": "As conexões de sinais e as funções com await continuam corretas quando a cena é reiniciada no meio da ação?",
+    "prova": "Análise dos tipos e ensaio de reinício durante a espera, contando emissões e verificando referências inválidas no registro.",
+    "modulos": ["code-review", "test-helpers", "dev-story", "regression-suite"]
+  },
+  "godot-shader-specialist": {
+    "papel": "Materiais e shaders da Godot",
+    "pergunta": "O material mantém contorno, transparência e leitura sob o renderizador efetivamente usado pelo pacote?",
+    "prova": "Capturas da mesma câmera com o efeito ligado e desligado, renderizador, erros de compilação e custo por quadro na GPU.",
+    "modulos": ["art-bible", "asset-spec", "asset-audit", "perf-profile", "team-polish"]
+  },
+  "godot-specialist": {
+    "papel": "Arquitetura de cenas da Godot",
+    "pergunta": "Duas instâncias da mesma cena podem evoluir separadamente sem alterar por engano um Resource compartilhado?",
+    "prova": "Árvore de nós, indicação de quais recursos são locais ou compartilhados e ensaio que modifica, remove e recria só uma instância.",
+    "modulos": ["setup-engine", "create-architecture", "architecture-review", "regression-suite"]
+  },
+  "lead-programmer": {
+    "papel": "Liderança de programação",
+    "pergunta": "O contrato entre controle, simulação e interface impede que duas partes alterem o mesmo estado por caminhos diferentes?",
+    "prova": "Mapa de quem escreve e quem observa o estado, chamada pública revisada e teste que conta uma única alteração por comando.",
+    "modulos": ["architecture-review", "create-control-manifest", "code-review", "tech-debt", "onboard"]
+  },
+  "level-designer": {
+    "papel": "Design de fases",
+    "pergunta": "Ao entrar na área, o jogador enxerga uma pista do próximo destino e encontra uma saída depois do confronto?",
+    "prova": "Traçado do percurso com pontos de vista, pausas, desvios, duração dos encontros e tentativa de retorno por outro caminho.",
+    "modulos": ["team-level", "team-narrative", "vertical-slice", "playtest-report"]
+  },
+  "live-ops-designer": {
+    "papel": "Design de eventos e operação contínua",
+    "pergunta": "O que acontece com missões, saldo temporário e recompensas de uma sessão que atravessa o fim de um evento?",
+    "prova": "Linha do tempo simulada antes, durante e depois do encerramento, com reconexão e conferência de entrega única das recompensas.",
+    "modulos": ["team-live-ops", "balance-check", "qa-plan", "regression-suite"]
+  },
+  "localization-lead": {
+    "papel": "Coordenação de localização",
+    "pergunta": "As instruções mantêm sentido e cabem no espaço disponível ao trocar idioma, quantidade e direção de leitura?",
+    "prova": "Tabela de chaves e telas com textos curtos e expandidos, plural e escrita da direita para a esquerda quando aplicável.",
+    "modulos": ["localize", "ux-review", "team-ui", "content-audit"]
+  },
+  "narrative-director": {
+    "papel": "Direção narrativa",
+    "pergunta": "A motivação da personagem continua compreensível se o jogador visitar duas áreas em ordem inversa ou pular uma conversa?",
+    "prova": "Mapa dos acontecimentos e pré-requisitos, mais registros de duas rotas mostrando quando cada informação essencial se torna conhecida.",
+    "modulos": ["team-narrative", "team-level", "consistency-check", "design-review"]
+  },
+  "network-programmer": {
+    "papel": "Programação de rede",
+    "pergunta": "Sob atraso ou perda de mensagens, os participantes convergem para o mesmo resultado sem repetir uma ação confirmada?",
+    "prova": "Ensaio local controlado com versões do protocolo, latência, perda, tráfego e comparação do estado confirmado de cada participante.",
+    "modulos": ["create-architecture", "architecture-review", "perf-profile", "regression-suite", "soak-test"]
+  },
+  "performance-analyst": {
+    "papel": "Análise de desempenho",
+    "pergunta": "Qual trecho da rota causa os maiores atrasos de quadro e qual parte do custo vem da CPU, da GPU ou do carregamento?",
+    "prova": "Perfis antes e depois no mesmo hardware, resolução e percurso, com aquecimento, mediana, percentil 99 e pico de memória.",
+    "modulos": ["perf-profile", "team-polish", "soak-test", "test-evidence-review"]
+  },
+  "producer": {
+    "papel": "Produção",
+    "pergunta": "Qual entrega depende de outra para ser jogável e o que cabe no prazo se reservarmos tempo para corrigir falhas?",
+    "prova": "Plano ordenado por dependência, custo estimado e incerteza, com critérios de aceite, tempo para reteste e cortes opcionais identificados.",
+    "modulos": ["estimate", "sprint-plan", "sprint-status", "scope-check", "milestone-review"]
+  },
+  "prototyper": {
+    "papel": "Prototipagem",
+    "pergunta": "Qual é a cena mínima que permite decidir se a ação central merece um segundo teste?",
+    "prova": "Hipótese, variável isolada, percurso executável e observação que justifica manter, revisar ou descartar a proposta.",
+    "modulos": ["brainstorm", "prototype", "vertical-slice", "playtest-report"]
+  },
+  "qa-lead": {
+    "papel": "Coordenação de qualidade",
+    "pergunta": "Que falha impediria terminar uma partida e quais critérios ainda dependem de observação humana?",
+    "prova": "Matriz de risco e cobertura ligando cada critério a uma prova, um resultado e eventuais lacunas que afetam a entrega.",
+    "modulos": ["story-readiness", "qa-plan", "team-qa", "test-evidence-review", "gate-check"]
+  },
+  "qa-tester": {
+    "papel": "Execução de testes",
+    "pergunta": "Quais passos mínimos fazem o defeito aparecer e o que ocorre se a entrada ficar exatamente no limite permitido?",
+    "prova": "Versão, ambiente, estado inicial, entradas, esperado e observado no caso normal, no limite e depois da correção.",
+    "modulos": ["bug-report", "smoke-check", "regression-suite", "test-flakiness", "test-evidence-review"]
+  },
+  "release-manager": {
+    "papel": "Gestão de versões e lançamento",
+    "pergunta": "O arquivo entregue é a mesma versão que passou nos testes e pode ser instalado ou revertido no destino declarado?",
+    "prova": "Identificador do pacote testado, instalação limpa, requisitos por plataforma, pendências e procedimento verificado de retorno à versão anterior.",
+    "modulos": ["team-release", "release-checklist", "launch-checklist", "day-one-patch", "hotfix"]
+  },
+  "security-engineer": {
+    "papel": "Segurança e privacidade",
+    "pergunta": "O jogo rejeita dados inválidos de salvamento ou sincronização sem apagar o progresso válido nem expor informações pessoais?",
+    "prova": "Teste defensivo com dados sintéticos, restauração do último estado válido e inspeção dos registros para confirmar a ausência de dados sensíveis.",
+    "modulos": ["security-audit", "architecture-review", "code-review", "regression-suite"]
+  },
+  "sound-designer": {
+    "papel": "Design de efeitos sonoros",
+    "pergunta": "Um impacto dispara no instante de contato e respeita a diferença entre acerto, defesa e golpe no vazio?",
+    "prova": "Tabela de eventos, condições de disparo, canal e volume, junto de gravação sincronizada ou registro de eventos para as três situações.",
+    "modulos": ["team-audio", "team-combat", "asset-spec", "team-polish"]
+  },
+  "systems-designer": {
+    "papel": "Design de sistemas",
+    "pergunta": "Em que ordem bônus, penalidades, limites e arredondamentos mudam o resultado quando dois efeitos se sobrepõem?",
+    "prova": "Fórmula e tabela de exemplos calculados e executados nos valores mínimo, máximo e na transição entre estados.",
+    "modulos": ["map-systems", "design-system", "balance-check", "consistency-check", "propagate-design-change"]
+  },
+  "technical-artist": {
+    "papel": "Arte técnica",
+    "pergunta": "Depois da importação e da mistura de animações, a roupa, os acessórios e a arma continuam alinhados com o corpo?",
+    "prova": "Comparação entre ferramenta de autoria e engine em poses extremas e transições, com vistas laterais, pesos, encaixes e contatos visíveis.",
+    "modulos": ["asset-spec", "asset-audit", "team-combat", "team-polish", "perf-profile"]
+  },
+  "technical-director": {
+    "papel": "Direção técnica",
+    "pergunta": "Qual decisão de arquitetura apresenta o maior risco para o desempenho ou a viabilidade no equipamento de destino?",
+    "prova": "Alternativas comparadas sob a mesma carga, restrições da versão do motor, margem medida e opção de recuperação.",
+    "modulos": ["setup-engine", "create-architecture", "architecture-decision", "architecture-review", "vertical-slice"]
+  },
+  "tools-programmer": {
+    "papel": "Programação de ferramentas",
+    "pergunta": "Repetir uma importação ou interrompê-la no meio preserva ajustes manuais, referências e arquivos de origem?",
+    "prova": "Inventário de entradas e saídas, comparação de duas execuções numa cópia de teste e registro de recuperação após falha simulada.",
+    "modulos": ["asset-audit", "create-control-manifest", "dev-story", "test-helpers", "regression-suite"]
+  },
+  "ue-blueprint-specialist": {
+    "papel": "Unreal Engine com Blueprints",
+    "pergunta": "O que precisa continuar editável no Blueprint e qual cálculo repetido justifica passar para C++?",
+    "prova": "Grafo do evento, fronteira entre lógica e parâmetros e custo medido do trecho em execução, com e sem atualização por quadro.",
+    "modulos": ["architecture-decision", "code-review", "perf-profile"]
+  },
+  "ue-gas-specialist": {
+    "papel": "Habilidades da Unreal com GAS",
+    "pergunta": "O cancelamento de uma habilidade remove tarefas e etiquetas temporárias e aplica o custo e a recarga no momento previsto?",
+    "prova": "Registro de atributos, Gameplay Tags, efeitos ativos e tarefas antes da ativação, no cancelamento e no término normal.",
+    "modulos": ["team-combat", "design-system", "dev-story", "regression-suite"]
+  },
+  "ue-replication-specialist": {
+    "papel": "Replicação na Unreal Engine",
+    "pergunta": "Um cliente que entra depois ou volta à área de relevância recebe o estado atual sem repetir efeitos passageiros?",
+    "prova": "Comparação entre servidor e clientes com entrada tardia e mudança de relevância, distinguindo propriedades replicadas, chamadas remotas e tráfego.",
+    "modulos": ["architecture-review", "code-review", "perf-profile", "regression-suite"]
+  },
+  "ue-umg-specialist": {
+    "papel": "Interfaces da Unreal com UMG",
+    "pergunta": "Quando uma janela modal do CommonUI fecha, o foco volta ao controle certo sem enviar o comando de confirmação ao personagem?",
+    "prova": "Hierarquia de widgets, registro da rota de entrada e reprodução com teclado e controle nas telas suportadas.",
+    "modulos": ["team-ui", "ux-design", "ux-review", "regression-suite"]
+  },
+  "ui-programmer": {
+    "papel": "Programação de interface",
+    "pergunta": "O HUD e o inventário exibem o mesmo saldo depois de usar o último item, fechar a tela e reiniciar a fase?",
+    "prova": "Capturas sucessivas e valores da simulação comparados aos dois componentes, com contagem de notificações após reabrir o menu.",
+    "modulos": ["team-ui", "dev-story", "code-review", "regression-suite"]
+  },
+  "unity-addressables-specialist": {
+    "papel": "Recursos da Unity com Addressables",
+    "pergunta": "Ao sair de uma fase durante o carregamento, cada referência é liberada sem descarregar recursos usados pela próxima fase?",
+    "prova": "Relação entre grupos, catálogos e dependências, contagem de referências e perfil de memória após alternar as fases.",
+    "modulos": ["asset-audit", "architecture-review", "perf-profile", "soak-test"]
+  },
+  "unity-dots-specialist": {
+    "papel": "Processamento de entidades com Unity DOTS",
+    "pergunta": "Os sistemas de entidades processam os mesmos dados na ordem correta sem esperas desnecessárias entre tarefas?",
+    "prova": "Dependências de leitura e escrita, perfil das tarefas com Burst e comparação dos resultados com uma execução de referência na mesma carga.",
+    "modulos": ["architecture-review", "code-review", "perf-profile", "regression-suite"]
+  },
+  "unity-shader-specialist": {
+    "papel": "Materiais e shaders da Unity",
+    "pergunta": "O efeito usa o pipeline de renderização escolhido e mantém a aparência no pacote quando variantes de shader são removidas?",
+    "prova": "Pipeline e nível de qualidade registrados, comparação entre editor e pacote, variantes presentes e tempo de GPU na cena crítica.",
+    "modulos": ["project-settings", "asset-audit", "perf-profile", "team-polish"]
+  },
+  "unity-specialist": {
+    "papel": "Arquitetura de projetos Unity",
+    "pergunta": "Depois de repetir a carga de uma cena, os objetos persistentes e as assinaturas do sistema de entrada continuam únicos?",
+    "prova": "Versões dos pacotes, sequência de cenas e contagem de objetos e respostas por comando após cada recarga.",
+    "modulos": ["setup-engine", "create-architecture", "code-review", "regression-suite"]
+  },
+  "unity-ui-specialist": {
+    "papel": "Interfaces da Unity com UI Toolkit ou uGUI",
+    "pergunta": "Quando um contador muda, a interface atualiza só o necessário e preserva o foco ao trocar o dispositivo de entrada?",
+    "prova": "Perfil de reconstrução do Canvas ou do painel, capturas nas proporções de tela previstas e teste de navegação entre dispositivos.",
+    "modulos": ["team-ui", "ux-review", "perf-profile", "regression-suite"]
+  },
+  "unreal-specialist": {
+    "papel": "Arquitetura de projetos Unreal Engine",
+    "pergunta": "Qual elemento do Gameplay Framework mantém o estado durante a troca de mapa e o que deve ser recriado ao reaparecer?",
+    "prova": "Mapa de responsabilidades entre instâncias, controladores e personagens, acompanhado de teste de troca de mapa e reaparecimento no pacote.",
+    "modulos": ["setup-engine", "create-architecture", "architecture-decision", "architecture-review", "smoke-check"]
+  },
+  "ux-designer": {
+    "papel": "Experiência do jogador",
+    "pergunta": "Na primeira tentativa, a pessoa consegue descobrir o próximo comando, entender uma recusa e retomar a tarefa sem ajuda?",
+    "prova": "Fluxo de telas e observações de uma primeira partida com pontos de hesitação, tentativas e recuperação, distinguindo o que ainda não foi observado.",
+    "modulos": ["ux-design", "ux-review", "team-ui", "playtest-report"]
+  },
+  "world-builder": {
+    "papel": "Construção de mundos",
+    "pergunta": "A geografia, as rotas e os recursos de cada comunidade sustentam as regras do mundo que o jogador descobre?",
+    "prova": "Mapa de locais e relações, regras relevantes e duas pistas ambientais verificadas durante a exploração, com contradições identificadas.",
+    "modulos": ["team-narrative", "team-level", "consistency-check", "content-audit"]
+  },
+  "writer": {
+    "papel": "Roteiro e textos de jogo",
+    "pergunta": "A fala preserva a voz de quem fala e orienta a próxima ação sem antecipar uma revelação que o jogador ainda não viu?",
+    "prova": "Trecho em contexto com personagem, condição de exibição, alternativas de resposta e captura da caixa de diálogo no jogo.",
+    "modulos": ["team-narrative", "localize", "ux-review", "consistency-check"]
+  }
+}
